@@ -1,0 +1,51 @@
+[
+{
+    "id": 1,
+    "name" : "boho-art",
+    "price":50.00,
+    "image":"./public/images/boho.jpeg"
+
+},
+{
+    "id": 2,
+    "name" : "Flowers",
+    "price":40.00,
+    "image":"./public/images/flowers.jpeg"
+
+},
+{
+    "id": 3,
+    "name" : "Bubbles Painting",
+    "price":20.00,
+    "image":"./public/images/bubbles.jpeg"
+
+},
+{
+    "id": 4,
+    "name" : "Shubh-Labh",
+    "price":50.00,
+    "image":"./public/images/clay-shubh-labh.jpeg"
+
+},
+{
+    "id": 5,
+    "name" : "Ganeshji",
+    "price":50.00,
+    "image":"./public/images/ganeji.jpeg"
+
+},
+{
+    "id": 6,
+    "name" : "Heart greeting card",
+    "price":50.00,
+    "image":"./public/images/heart-open.jpeg"
+
+},
+{
+    "id": 7,
+    "name" : "Krishna Eyes",
+    "price":60.00,
+    "image":"./public/images/krishnaji.jpeg"
+
+}
+]
